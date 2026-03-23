@@ -1,0 +1,28 @@
+packages:
+  "framer-motion": "For premium scroll-triggered reveal animations"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes"
+
+images:
+  - path: "artifacts/landing-page/public/images/hero-dashboard.png"
+    description: "Abstract SaaS dashboard interface showing automated workflows, connecting nodes, and performance charts in deep navy blue and bright electric blue accents, modern 3D minimal style, premium clean UI"
+    aspect_ratio: "16:9"
+  - path: "artifacts/landing-page/public/images/workflow-nodes.png"
+    description: "Abstract 3D illustration of connecting nodes, AI processing, and workflow automation, glowing lines on a white and light blue background, premium tech style"
+    aspect_ratio: "4:3"
+  - path: "artifacts/landing-page/public/images/avatar-1.png"
+    description: "Professional headshot of a confident woman in a modern office, smiling, warm lighting, isolated on clean background"
+    aspect_ratio: "1:1"
+  - path: "artifacts/landing-page/public/images/avatar-2.png"
+    description: "Professional headshot of a friendly man in a clinic setting, smiling, warm lighting, isolated on clean background"
+    aspect_ratio: "1:1"
+  - path: "artifacts/landing-page/public/images/avatar-3.png"
+    description: "Professional headshot of a business woman, medical office background, confident smile, high quality"
+    aspect_ratio: "1:1"
+  - path: "artifacts/landing-page/public/images/logo.png"
+    description: "Minimal geometric tech logo mark in bright blue and navy, transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - This is a pure frontend landing page without a backend API.
+  - Form submissions will be simulated with a success toast.
