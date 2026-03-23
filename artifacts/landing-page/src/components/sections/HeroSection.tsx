@@ -56,39 +56,39 @@ export function HeroSection() {
             </FadeIn>
           </div>
 
-          <FadeIn direction="left" delay={0.2} className="relative">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl shadow-primary/10 border border-border/50 bg-white p-2">
+          <FadeIn direction="left" delay={0.2} className="relative px-8">
+            <div className="relative rounded-2xl shadow-2xl shadow-primary/10 border border-border/50 bg-white p-2">
               <img
                 src={`${import.meta.env.BASE_URL}images/hero-dashboard.png`}
                 alt="AI Automation Dashboard"
                 className="w-full h-auto rounded-xl object-cover"
               />
-              {/* Floating element 1 */}
-              <div className="absolute -left-6 top-1/4 glass p-4 rounded-xl shadow-lg animate-bounce" style={{ animationDuration: '4s' }}>
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600">
-                    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-sm font-bold text-foreground">Appointment Booked</p>
-                    <p className="text-xs text-muted-foreground">via AI Receptionist</p>
-                  </div>
+            </div>
+            {/* Floating element 1 */}
+            <div className="absolute left-0 top-1/4 bg-white p-4 rounded-xl shadow-xl border border-border animate-bounce" style={{ animationDuration: '4s' }}>
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 flex-shrink-0">
+                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div>
+                  <p className="text-sm font-bold text-foreground whitespace-nowrap">Appointment Booked</p>
+                  <p className="text-xs text-muted-foreground whitespace-nowrap">via AI Receptionist</p>
                 </div>
               </div>
-              {/* Floating element 2 */}
-              <div className="absolute -right-6 bottom-1/4 glass p-4 rounded-xl shadow-lg animate-bounce" style={{ animationDuration: '5s', animationDelay: '1s' }}>
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center text-accent">
-                    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-sm font-bold text-foreground">Lead Followed Up</p>
-                    <p className="text-xs text-muted-foreground">Instantly</p>
-                  </div>
+            </div>
+            {/* Floating element 2 */}
+            <div className="absolute right-0 bottom-1/4 bg-white p-4 rounded-xl shadow-xl border border-border animate-bounce" style={{ animationDuration: '5s', animationDelay: '1s' }}>
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center text-accent flex-shrink-0">
+                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                  </svg>
+                </div>
+                <div>
+                  <p className="text-sm font-bold text-foreground whitespace-nowrap">Lead Followed Up</p>
+                  <p className="text-xs text-muted-foreground whitespace-nowrap">Instantly</p>
                 </div>
               </div>
             </div>
