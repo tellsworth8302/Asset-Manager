@@ -97,6 +97,17 @@ const industryDetails: Record<string, {
       { icon: <FileCheck className="w-4 h-4" />, title: "Payment Reminders", detail: "Automated invoice reminders to keep cash flow healthy" },
     ]
   },
+  "Roofing Companies": {
+    emoji: "🏠",
+    headline: "Win more roofing jobs before the competition even calls back",
+    description: "Roofing leads move fast — storm damage, urgent repairs, and insurance jobs go to whoever responds first. Our automation makes sure that's you.",
+    automations: [
+      { icon: <Zap className="w-4 h-4" />, title: "Instant Lead Response", detail: "Auto-text every new lead within seconds so you beat competitors to the job" },
+      { icon: <FileCheck className="w-4 h-4" />, title: "Estimate Follow-Up", detail: "Automated multi-touch follow-up until customers approve or decline your quote" },
+      { icon: <Calendar className="w-4 h-4" />, title: "Inspection Scheduling", detail: "Self-serve booking links sent directly to homeowners to schedule roof inspections" },
+      { icon: <MessageSquare className="w-4 h-4" />, title: "Insurance Job Reminders", detail: "Automated check-ins keep insurance claim jobs moving and reduce drop-off" },
+    ]
+  },
 };
 
 export function ProcessSection() {
