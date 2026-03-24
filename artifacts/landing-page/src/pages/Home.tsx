@@ -3,6 +3,7 @@ import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { ProblemSection } from "@/components/sections/ProblemSection";
 import { SolutionSection } from "@/components/sections/SolutionSection";
+import { AiReceptionistSection } from "@/components/sections/AiReceptionistSection";
 import { RoiSection } from "@/components/sections/RoiSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { TestimonialSection } from "@/components/sections/TestimonialSection";
@@ -16,6 +17,7 @@ export default function Home() {
         <HeroSection />
         <ProblemSection />
         <SolutionSection />
+        <AiReceptionistSection />
         <RoiSection />
         <ProcessSection />
         <TestimonialSection />
