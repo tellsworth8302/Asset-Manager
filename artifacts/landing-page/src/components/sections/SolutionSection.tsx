@@ -6,7 +6,7 @@ const features = [
   {
     icon: <Bot className="w-6 h-6 text-accent" />,
     title: "AI Receptionist",
-    description: "Answers calls, handles basic questions, and books appointments 24/7 without a break."
+    description: "Holds natural, two-way conversations with callers — answers questions about your services, pricing, and availability, schedules and reschedules appointments, and handles inquiries the way a knowledgeable front desk team member would, 24/7."
   },
   {
     icon: <CalendarCheck className="w-6 h-6 text-accent" />,
