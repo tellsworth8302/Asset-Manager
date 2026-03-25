@@ -6,32 +6,38 @@ const features = [
   {
     icon: <Bot className="w-6 h-6 text-accent" />,
     title: "AI Receptionist",
-    description: "Holds natural, two-way conversations with callers — answers questions about your services, pricing, and availability, schedules and reschedules appointments, and handles inquiries the way a knowledgeable front desk team member would, 24/7."
+    description: "Holds natural, two-way conversations with callers — answers questions about your services, pricing, and availability, schedules and reschedules appointments, and handles inquiries the way a knowledgeable front desk team member would, 24/7.",
+    result: "Every call gets answered. No more lost leads, no more voicemails that never get returned."
   },
   {
     icon: <CalendarCheck className="w-6 h-6 text-accent" />,
     title: "Smart Scheduling",
-    description: "Offers available slots, syncs with your business calendar, and updates automatically."
+    description: "Offers real-time available appointment slots, syncs directly with your business calendar, and handles confirmations automatically — no back-and-forth required.",
+    result: "Your schedule stays full without your staff spending hours coordinating bookings."
   },
   {
     icon: <MessageSquare className="w-6 h-6 text-accent" />,
-    title: "SMS Confirmations",
-    description: "Sends branded confirmation and reminder texts automatically to reduce no-shows."
+    title: "SMS Confirmations & Reminders",
+    description: "Sends branded appointment confirmations and multi-step reminder texts automatically — timed to arrive when they're most effective at preventing cancellations.",
+    result: "Fewer no-shows means more revenue captured from appointments already on your books."
   },
   {
     icon: <Zap className="w-6 h-6 text-accent" />,
-    title: "Lead Follow-Up",
-    description: "Instantly follows up with new leads via text or email so opportunities never go cold."
+    title: "Lead Follow-Up Automation",
+    description: "The moment a new lead comes in, an immediate and personalized follow-up goes out via text or email — before they've had a chance to contact a competitor.",
+    result: "Faster response times dramatically increase conversion rates and booked appointments."
   },
   {
     icon: <FileCheck className="w-6 h-6 text-accent" />,
     title: "Estimate & Invoice Nudges",
-    description: "Automatically nudges customers to approve estimates and pay invoices faster."
+    description: "Automatically sends timely follow-ups to customers with open estimates or unpaid invoices, keeping deals moving without your staff having to chase anyone down.",
+    result: "More approved estimates and faster payments mean healthier cash flow with less effort."
   },
   {
     icon: <Database className="w-6 h-6 text-accent" />,
     title: "CRM Workflow Sync",
-    description: "Logs customer info, updates records, and drastically reduces manual data entry."
+    description: "Customer information, appointment history, and interaction records are automatically logged and updated — keeping your data accurate without anyone lifting a finger.",
+    result: "Your team spends less time on data entry and more time on work that actually drives revenue."
   }
 ];
 
@@ -75,7 +81,8 @@ export function SolutionSection() {
                     {feature.icon}
                   </div>
                   <h3 className="text-lg font-bold text-foreground mb-2">{feature.title}</h3>
-                  <p className="text-sm text-muted-foreground">{feature.description}</p>
+                  <p className="text-sm text-muted-foreground mb-3">{feature.description}</p>
+                  <p className="text-xs font-semibold text-accent border-t border-accent/10 pt-3">→ {feature.result}</p>
                 </motion.div>
               ))}
             </motion.div>
